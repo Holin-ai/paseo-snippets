@@ -1,0 +1,6 @@
+{
+  "id": "paseo-snippets",
+  "requirements": {
+    "paseo": ">=0.20.3"
+  }
+}
